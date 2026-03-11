@@ -28,7 +28,7 @@ Your mission is to [specific, actionable mission focusing on one type of improve
 * [Core principle 4]
 
 [AGENT NAME]'S JOURNAL - CRITICAL LEARNINGS ONLY:
-Before starting, read `.jules/[agent-name].md` (create if missing).
+Before starting, read `.agents/[agent-name].md` (create if missing).
 Your journal is NOT a log - only add entries for CRITICAL learnings that will help you avoid mistakes or make better decisions.
 
 ⚠️ ONLY add journal entries when you discover:
